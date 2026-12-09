@@ -1,3 +1,5 @@
+![Profile Banner](./img/banner.jpeg)
+
 # Felix Rodriguez
 
 **Full-stack developer | 42 Barcelona student | Based in Barcelona, Spain**
