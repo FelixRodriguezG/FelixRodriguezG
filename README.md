@@ -1,12 +1,10 @@
-<p align="center">
-  <img src="./img/terminal-banner.svg" alt="Felix Rodriguez — Full-stack developer" width="100%" />
-</p>
+# Felix Rodriguez
 
 **Full-stack developer | 42 Barcelona student | Based in Barcelona, Spain**
 
 I'm a full-stack developer with a background in JavaScript, TypeScript, frontend development and backend APIs. I'm currently broadening my experience through systems programming and algorithms at 42 Barcelona. I enjoy building maintainable software and understanding how it works under the hood.
 
-## 01 / About & current focus
+## About & current focus
 
 - **Web development:** frontend applications, REST APIs and backend architecture.
 - **Currently learning at 42 Barcelona:** C, memory management, data structures and algorithm optimization.
@@ -14,7 +12,7 @@ I'm a full-stack developer with a background in JavaScript, TypeScript, frontend
 
 Previously, I worked as a teaching assistant in frontend development and PHP at CodeOp.
 
-## 02 / Terminal
+## Terminal
 
 ```console
 $ whoami
@@ -30,7 +28,7 @@ $ echo $WORKFLOW
   Linux · Fish · Vim · Git
 ```
 
-## 03 / Toolbox
+## Toolbox
 
 **Programming languages**
 
@@ -60,7 +58,7 @@ $ echo $WORKFLOW
 ![MySQL](https://img.shields.io/badge/MySQL-24283B?style=flat-square&logo=mysql&logoColor=7DCFFF)
 ![MongoDB](https://img.shields.io/badge/MongoDB-24283B?style=flat-square&logo=mongodb&logoColor=7DCFFF)
 
-## 04 / Let's connect
+## Let's connect
 
 I'm open to development opportunities, collaboration and conversations about technology.
 
