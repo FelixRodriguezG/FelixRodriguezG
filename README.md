@@ -43,6 +43,19 @@ $ echo $WORKFLOW
 
 ![Linux, Git, Vim, MySQL, MongoDB](https://skillicons.dev/icons?i=linux,git,vim,mysql,mongodb&theme=dark&perline=8)
 
+## Collaborative projects
+
+Team projects I have contributed to.
+
+| Project | Description | Technologies |
+| --- | --- | --- |
+| [RUOK](https://github.com/NASAHACKATON2026FTHEALTH42U/RUOK) | Astronaut health monitoring prototype | React · TypeScript · FastAPI |
+| [Askode](https://github.com/creativesDevs/Askode) | Educational quiz game | Vue |
+| [IronWars](https://github.com/YronJack/IronWars) | Programming learning platform | Java · Spring Boot · MySQL |
+| [IronLibrary](https://github.com/IronLibrary/IronLibrary) | Library management application | Java · MVC · CSV |
+| [Iron Battle](https://github.com/iron-battle/homework-ironhack) | Turn-based RPG battle simulator | Java |
+| [PomodoroWeb](https://github.com/ProyectosWebComunidadMoureDev/PomodoroWeb) | Collaborative productivity application | HTML · CSS · JavaScript |
+
 ## Contributions
 
 ![Public GitHub activity](./img/github-activity.svg)
