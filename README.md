@@ -2,6 +2,8 @@
 
 # Felix Rodriguez
 
+English · [Español](./README.es.md)
+
 **Full-stack developer | 42 Barcelona student | Based in Barcelona, Spain**
 
 I'm a full-stack developer with a background in JavaScript, TypeScript, frontend development and backend APIs. I'm currently broadening my experience through systems programming and algorithms at 42 Barcelona. I enjoy building maintainable software and understanding how it works under the hood.
@@ -31,31 +33,15 @@ $ echo $WORKFLOW
 
 **Programming languages**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-24283B?style=flat-square&logo=javascript&logoColor=7DCFFF)
-![TypeScript](https://img.shields.io/badge/TypeScript-24283B?style=flat-square&logo=typescript&logoColor=7DCFFF)
-![Java](https://img.shields.io/badge/Java-24283B?style=flat-square&logo=openjdk&logoColor=7DCFFF)
-![PHP](https://img.shields.io/badge/PHP-24283B?style=flat-square&logo=php&logoColor=7DCFFF)
-![Python](https://img.shields.io/badge/Python-24283B?style=flat-square&logo=python&logoColor=7DCFFF)
-![C](https://img.shields.io/badge/C-24283B?style=flat-square&logo=c&logoColor=7DCFFF)
+![JavaScript, TypeScript, Java, PHP, Python, C](https://skillicons.dev/icons?i=js,ts,java,php,py,c&theme=dark&perline=8)
 
 **Web development**
 
-![HTML5](https://img.shields.io/badge/HTML5-24283B?style=flat-square&logo=html5&logoColor=7DCFFF)
-![CSS3](https://img.shields.io/badge/CSS3-24283B?style=flat-square&logo=css&logoColor=7DCFFF)
-![React](https://img.shields.io/badge/React-24283B?style=flat-square&logo=react&logoColor=7DCFFF)
-![Vue](https://img.shields.io/badge/Vue-24283B?style=flat-square&logo=vuedotjs&logoColor=7DCFFF)
-![Node](https://img.shields.io/badge/Node-24283B?style=flat-square&logo=nodedotjs&logoColor=7DCFFF)
-![NestJS](https://img.shields.io/badge/NestJS-24283B?style=flat-square&logo=nestjs&logoColor=7DCFFF)
-![Spring](https://img.shields.io/badge/Spring-24283B?style=flat-square&logo=springboot&logoColor=7DCFFF)
-![Astro](https://img.shields.io/badge/Astro-24283B?style=flat-square&logo=astro&logoColor=7DCFFF)
+![HTML, CSS, React, Vue, Node.js, NestJS, Spring Boot, Astro](https://skillicons.dev/icons?i=html,css,react,vue,nodejs,nestjs,spring,astro&theme=dark&perline=8)
 
 **Tools & databases**
 
-![Linux](https://img.shields.io/badge/Linux-24283B?style=flat-square&logo=linux&logoColor=7DCFFF)
-![Git](https://img.shields.io/badge/Git-24283B?style=flat-square&logo=git&logoColor=7DCFFF)
-![Vim](https://img.shields.io/badge/Vim-24283B?style=flat-square&logo=vim&logoColor=7DCFFF)
-![MySQL](https://img.shields.io/badge/MySQL-24283B?style=flat-square&logo=mysql&logoColor=7DCFFF)
-![MongoDB](https://img.shields.io/badge/MongoDB-24283B?style=flat-square&logo=mongodb&logoColor=7DCFFF)
+![Linux, Git, Vim, MySQL, MongoDB](https://skillicons.dev/icons?i=linux,git,vim,mysql,mongodb&theme=dark&perline=8)
 
 ## Contributions
 
