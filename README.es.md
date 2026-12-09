@@ -45,6 +45,8 @@ $ echo $WORKFLOW
 
 ## Contribuciones
 
+![Actividad pública en GitHub](./img/github-activity.svg)
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FelixRodriguezG/FelixRodriguezG/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FelixRodriguezG/FelixRodriguezG/output/pacman-contribution-graph.svg">
