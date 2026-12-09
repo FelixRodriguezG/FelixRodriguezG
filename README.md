@@ -15,9 +15,6 @@ Previously, I worked as a teaching assistant in frontend development and PHP at 
 ## Terminal
 
 ```console
-$ whoami
-  Full-stack developer & 42 Barcelona student
-
 $ echo $STACK
   JavaScript · TypeScript · Java · PHP · Python
 
