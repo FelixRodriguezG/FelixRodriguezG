@@ -57,6 +57,14 @@ $ echo $WORKFLOW
 ![MySQL](https://img.shields.io/badge/MySQL-24283B?style=flat-square&logo=mysql&logoColor=7DCFFF)
 ![MongoDB](https://img.shields.io/badge/MongoDB-24283B?style=flat-square&logo=mongodb&logoColor=7DCFFF)
 
+## Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FelixRodriguezG/FelixRodriguezG/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FelixRodriguezG/FelixRodriguezG/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/FelixRodriguezG/FelixRodriguezG/output/pacman-contribution-graph.svg">
+</picture>
+
 ## Let's connect
 
 I'm open to development opportunities, collaboration and conversations about technology.
