@@ -14,18 +14,6 @@ I come from a web development background and am currently expanding my skills in
 
 Previously, I worked as a teaching assistant in frontend development and PHP at CodeOp.
 
-## Featured project
-
-### [Push_swap — 42 Barcelona](https://github.com/FelixRodriguezG/push_swap_rank1_bcn42)
-
-A sorting program written in C, developed collaboratively as part of the 42 curriculum. It explores three sorting strategies (greedy insertion, chunk-based sorting and MSD radix sort), an adaptive strategy selector, a checker and operation-count benchmarks.
-
-| Other repositories | Focus |
-| --- | --- |
-| [Nestmovies](https://github.com/FelixRodriguezG/Nestmovies) | NestJS and REST API practice |
-| [React Frontend Toolkit](https://github.com/FelixRodriguezG/React-Frontend-Toolkit) | React development |
-| [Portfolio Astro](https://github.com/FelixRodriguezG/Portfolio-Astro) | Astro and Vue |
-
 ## Technologies
 
 **Systems & languages**
