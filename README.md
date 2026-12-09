@@ -21,7 +21,7 @@ $ whoami
   Full-stack developer & 42 Barcelona student
 
 $ echo $STACK
-  JavaScript · TypeScript · Java · PHP
+  JavaScript · TypeScript · Java · PHP · Python
 
 $ echo $LEARNING
   C · Systems programming · Algorithms
@@ -38,6 +38,7 @@ $ echo $WORKFLOW
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 
 **Web development**
