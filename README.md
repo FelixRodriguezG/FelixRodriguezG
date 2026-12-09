@@ -4,12 +4,12 @@
 
 **Full-stack developer | 42 Barcelona student | Based in Barcelona, Spain**
 
-I come from a web development background and am currently expanding my skills in systems programming, algorithms and software engineering at 42 Barcelona. I enjoy understanding how software works under the hood and building maintainable solutions with others.
+I'm a full-stack developer with a background in JavaScript, TypeScript, frontend development and backend APIs. I'm currently broadening my experience through systems programming and algorithms at 42 Barcelona. I enjoy building maintainable software and understanding how it works under the hood.
 
 ## What I'm working on
 
-- **42 Barcelona:** C, memory management, pointers, data structures and algorithm optimization.
 - **Web development:** frontend applications, REST APIs and backend architecture.
+- **Currently learning at 42 Barcelona:** C, memory management, data structures and algorithm optimization.
 - **Software craftsmanship:** clean code, debugging, testing and collaborative development.
 
 Previously, I worked as a teaching assistant in frontend development and PHP at CodeOp.
@@ -20,8 +20,11 @@ Previously, I worked as a teaching assistant in frontend development and PHP at 
 $ whoami
   Full-stack developer & 42 Barcelona student
 
-$ echo $FOCUS
-  C · Systems programming · Web development
+$ echo $STACK
+  JavaScript · TypeScript · Java · PHP
+
+$ echo $LEARNING
+  C · Systems programming · Algorithms
 
 $ echo $WORKFLOW
   Linux · Fish · Vim · Git
@@ -29,13 +32,13 @@ $ echo $WORKFLOW
 
 ## Technologies
 
-**Systems & languages**
+**Programming languages**
 
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 
 **Web development**
 
