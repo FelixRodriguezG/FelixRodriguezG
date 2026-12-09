@@ -14,6 +14,19 @@ I come from a web development background and am currently expanding my skills in
 
 Previously, I worked as a teaching assistant in frontend development and PHP at CodeOp.
 
+## Current environment
+
+```console
+$ whoami
+  Full-stack developer & 42 Barcelona student
+
+$ echo $FOCUS
+  C · Systems programming · Web development
+
+$ echo $WORKFLOW
+  Linux · Fish · Vim · Git
+```
+
 ## Technologies
 
 **Systems & languages**
@@ -49,10 +62,3 @@ I'm open to development opportunities, collaboration and conversations about tec
 
 [LinkedIn](https://www.linkedin.com/in/felix-rodriguez-dev/) · [Email](mailto:felix.rg.coding.is.fun@gmail.com) · [CodePen](https://codepen.io/Felix-Rodriguez-Gonzalez) · [Résumé](https://www.canva.com/design/DAGN2_QFy6U/Fujw0m_ZNGz7J58Ov8Go_A/view)
 
----
-
-<p align="center">
-  <a href="https://github.com/devxb/gitanimals">
-    <img alt="GitAnimals" src="https://render.gitanimals.org/lines/FelixRodriguezG?pet-id=651340498570836706" width="600" height="120" />
-  </a>
-</p>
